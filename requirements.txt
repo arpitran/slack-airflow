@@ -1,1 +1,1 @@
-apache-airflow[crypto,celery,postgres,jdbc,ssh,slack]==1.10.10
+apache-airflow[crypto,celery,postgres,jdbc,ssh,slack]==3.2.0b1
